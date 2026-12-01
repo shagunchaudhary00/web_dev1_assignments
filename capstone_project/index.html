@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie — Delicious Food Delivered</title>
+  <!-- Google Font -->
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Accessibility: Skip to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation (Flexbox) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="ZaykaRush" Home">ZayakaRush</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#signup">Sign Up</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-buttons">
+        <a href="#signup" class="btn btn-outline">Login</a>
+        <a href="#signup" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero / Banner Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Bringing joy <span class="highlight">through delicious</span> food.</h1>
+          <p>Order from your favorite restaurants and get your meal delivered fast, fresh, and hot. Each bite filled with flavor!</p>
+          <div class="hero-actions">
+            <a href="#restaurants" class="btn btn-primary">Order Now</a>
+            <a href="#categories" class="btn btn-outline">Explore Menu</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="https://static.vecteezy.com/system/resources/previews/040/826/352/large_2x/ai-generated-top-view-delicious-italian-pizza-on-dark-background-photo.jpg" alt="Overhead view of a freshly baked gourmet pizza on a dark background" />
+        </div>
+      </div>
+
+      <!-- Visual Search / Filter Bar -->
+      <div class="container">
+        <form class="search-bar" aria-label="Search restaurants and food">
+          <div class="search-field">
+            <label for="location" class="sr-only">Enter your location</label>
+            <input type="text" id="location" placeholder="Enter your location" />
+          </div>
+
+          <div class="search-field">
+            <label for="category-select" class="sr-only">Select category</label>
+            <select id="category-select">
+              <option value="all">All Categories</option>
+              <option value="pizza">Pizza</option>
+              <option value="burgers">Burgers</option>
+              <option value="sushi">Sushi</option>
+              <option value="indian">Indian</option>
+              <option value="chinese">Chinese</option>
+              <option value="desserts">Desserts</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Section 1: Browse by Category (CSS Grid) -->
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <span class="category-icon" aria-hidden="true">🍕</span>
+            <h3>Pizza</h3>
+          </article>
+
+          <article class="category-card">
+            <span class="category-icon" aria-hidden="true">🍔</span>
+            <h3>Burgers</h3>
+          </article>
+
+          <article class="category-card">
+            <span class="category-icon" aria-hidden="true">🍣</span>
+            <h3>Sushi</h3>
+          </article>
+
+          <article class="category-card">
+            <span class="category-icon" aria-hidden="true">🍛</span>
+            <h3>Indian</h3>
+          </article>
+
+          <article class="category-card">
+            <span class="category-icon" aria-hidden="true">🥡</span>
+            <h3>Chinese</h3>
+          </article>
+
+          <article class="category-card">
+            <span class="category-icon" aria-hidden="true">🧁</span>
+            <h3>Desserts</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Restaurants (CSS Grid) -->
+    <section id="restaurants" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Restaurants</h2>
+
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1692737580547-b45bb4a02356?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cGl6emElMjBwZXBwZXJvbml8ZW58MHx8MHx8fDA%3D" alt="Freshly baked pepperoni pizza from Pizza Palace" />
+            <div class="card-body">
+              <h3>Pizza Palace</h3>
+              <p class="cuisine">Pizza, Italian</p>
+              <p class="rating">★ 4.8</p>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://thumbs.dreamstime.com/b/double-burger-fries-wooden-board-tasty-beef-patty-cheese-lettuce-french-crispy-golden-color-restaurant-food-fast-meal-386923613.jpg" alt="Double cheeseburger with lettuce and fries from Burger Hub" />
+            <div class="card-body">
+              <h3>Burger Hub</h3>
+              <p class="cuisine">Burgers, Fast Food</p>
+              <p class="rating">★ 4.6</p>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7wSRg568hCGhq0rHbgHUPD5LL6vHHkEh0gEXCN4Nshw&s=10" alt="Assorted salmon and tuna sushi rolls from Sushi World" />
+            <div class="card-body">
+              <h3>Sushi World</h3>
+              <p class="cuisine">Sushi, Japanese</p>
+              <p class="rating">★ 4.7</p>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_FnEYy0zNDtN1M7igUBJ6DX6WAmuqxwRT41Amh44VWteS4agHZuj93lAL&s=10" alt="Traditional Indian curry bowl with naan bread from Spice Route" />
+            <div class="card-body">
+              <h3>Spice Route</h3>
+              <p class="cuisine">Indian, Curry</p>
+              <p class="rating">★ 4.5</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Promo Offers (CSS Grid) -->
+    <section id="offers" class="section">
+      <div class="container">
+        <h2 class="section-title">Promo Offers</h2>
+
+        <div class="offers-grid">
+          <article class="offer-card">
+            <span class="offer-icon" aria-hidden="true">🎉</span>
+            <p><strong>Get 30% OFF</strong> on your first order!</p>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-icon" aria-hidden="true">🚚</span>
+            <p><strong>Free delivery</strong> on orders above $20</p>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-icon" aria-hidden="true">🍔</span>
+            <p><strong>Buy 1 Get 1 Free</strong> on Burgers every Friday</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Customer Testimonials (CSS Grid) -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <img src="https://img.freepik.com/premium-photo/corporate-business-young-women-employee-photos_983969-411.jpg?w=2000" alt="Portrait of customer Sarah M." />
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Foodie makes ordering food so easy and quick! The delivery is always on time and the food is hot."</blockquote>
+            <cite>Sarah M.</cite>
+          </article>
+
+          <article class="testimonial-card">
+            <img src="https://img.freepik.com/premium-photo/professional-business-man-smiling-face_1122860-21.jpg" alt="Portrait of customer James L." />
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"Great selection of restaurants and amazing offers. Highly recommend to all food lovers!"</blockquote>
+            <cite>James L.</cite>
+          </article>
+
+          <article class="testimonial-card">
+            <img src="https://cdn.pixabay.com/photo/2022/07/25/04/52/woman-7342861_1280.jpg" alt="Portrait of customer Priya S." />
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"The app is super user-friendly and the customer support is fantastic. Love Foodie!"</blockquote>
+            <cite>Priya S.</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Required Form Section (Sign-up / Inquiry Form with Labels) -->
+    <section id="signup" class="section form-section">
+      <div class="container">
+        <h2 class="section-title">Join Foodie &amp; Get Exclusive Deals</h2>
+
+        <form class="signup-form" action="#" method="post">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="e.g. Alex Johnson" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="e.g. alex@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="address">Delivery Address</label>
+            <input type="text" id="address" name="address" placeholder="Street address, City" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+        </form>
+      </div>
+    </section>
+           

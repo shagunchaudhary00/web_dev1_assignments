@@ -1,0 +1,433 @@
+/* 1. COLOR & FONT VARIABLES */
+:root {
+  --orange: #f27d0c;
+  --orange-hover: #d96b00;
+  --black: #0b0a09;
+  --dark-card: #1a1816;
+  --border: #2e2a26;
+  --white: #f5f3f0;
+  --gray: #a39e98;
+  --font: 'Poppins', sans-serif;
+}
+
+/* 2. BASIC PAGE SETUP */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Accessibility helpers */
+.skip-link {
+  position: absolute;
+  top: -3rem;
+  left: 1rem;
+  background: var(--orange);
+  color: var(--black);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.sr-only {
+  display: none;
+}
+
+/* 3. BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.btn-primary {
+  background-color: var(--orange);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: var(--orange-hover);
+}
+
+.btn-outline {
+  background-color: var(--dark-card);
+  color: var(--white);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* 4. HEADER & NAVIGATION (Flexbox) */
+.site-header {
+  background-color: var(--dark-card);
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--gray);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: var(--orange);
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* 5. HERO BANNER & ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--border);
+  animation: fadeIn 0.7s ease;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: var(--orange);
+}
+
+.hero-text p {
+  color: var(--gray);
+  margin-bottom: 1.5rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-image img {
+  border-radius: 1rem;
+  height: 17rem;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Search Bar */
+.search-bar {
+  background-color: var(--dark-card);
+  padding: 0.75rem;
+  border-radius: 2rem;
+  border: 1px solid var(--border);
+  display: flex;
+  gap: 0.75rem;
+}
+
+.search-field {
+  flex: 1;
+}
+
+.search-field input,
+.search-field select {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  background-color: var(--black);
+  color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 2rem;
+  font-family: inherit;
+}
+
+/* 6. ALL CARD GRIDS (Categories, Restaurants, Offers, Reviews) */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.offers-grid,
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+/* Shared styling for all cards */
+.category-card,
+.restaurant-card,
+.offer-card,
+.testimonial-card {
+  background-color: var(--dark-card);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  transition: all 0.25s ease;
+}
+
+.category-card:hover,
+.restaurant-card:hover,
+.offer-card:hover,
+.testimonial-card:hover {
+  border-color: var(--orange);
+  transform: translateY(-4px);
+}
+
+/* Specific Card Details */
+.category-card,
+.testimonial-card {
+  text-align: center;
+}
+
+.category-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.restaurant-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.restaurant-card img {
+  width: 100%;
+  height: 10rem;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.cuisine,
+.testimonial-card blockquote {
+  color: var(--gray);
+  font-size: 0.9rem;
+  margin: 0.4rem 0;
+}
+
+.rating,
+.stars,
+.offer-card strong {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+.offer-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.offer-icon {
+  font-size: 1.75rem;
+}
+
+.testimonial-card img {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 0.5rem;
+  border: 2px solid var(--orange);
+}
+
+.testimonial-card cite {
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* 7. SIGN-UP FORM */
+.signup-form {
+  background-color: var(--dark-card);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 30rem;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background-color: var(--black);
+  color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  font-family: inherit;
+}
+
+/* 8. FOOTER (Flexbox) */
+.site-footer {
+  background-color: var(--dark-card);
+  border-top: 1px solid var(--border);
+  padding: 2rem 0;
+  margin-top: 2rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-note,
+.copyright {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: var(--white);
+  transition: all 0.25s ease;
+}
+
+.social-links a:hover {
+  color: var(--orange);
+}
+
+/* 9. RESPONSIVE DESIGN (Tablet & Mobile) */
+@media (max-width: 768px) {
+  .header-inner,
+  .footer-inner,
+  .search-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-grid,
+  .category-grid,
+  .restaurant-grid,
+  .offers-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-bar {
+    border-radius: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 15px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+}
